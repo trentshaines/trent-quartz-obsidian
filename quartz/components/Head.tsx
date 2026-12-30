@@ -56,6 +56,32 @@ export default (() => {
         <link href="https://cdn.jsdelivr.net/npm/@fontsource/iosevka/500.css" rel="stylesheet" crossOrigin="anonymous" />
         <link href="https://cdn.jsdelivr.net/npm/@fontsource/iosevka/600.css" rel="stylesheet" crossOrigin="anonymous" />
         <link href="https://cdn.jsdelivr.net/npm/@fontsource/iosevka/700.css" rel="stylesheet" crossOrigin="anonymous" />
+        {/* Newsreader (body text) from Fontsource CDN */}
+        <link
+          href="https://cdn.jsdelivr.net/npm/@fontsource/newsreader/400.css"
+          rel="stylesheet"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://cdn.jsdelivr.net/npm/@fontsource/newsreader/400-italic.css"
+          rel="stylesheet"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://cdn.jsdelivr.net/npm/@fontsource/newsreader/500.css"
+          rel="stylesheet"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://cdn.jsdelivr.net/npm/@fontsource/newsreader/600.css"
+          rel="stylesheet"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://cdn.jsdelivr.net/npm/@fontsource/newsreader/700.css"
+          rel="stylesheet"
+          crossOrigin="anonymous"
+        />
         <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossOrigin="anonymous" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
