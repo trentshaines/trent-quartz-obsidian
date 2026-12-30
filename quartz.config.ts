@@ -24,7 +24,7 @@ const config: QuartzConfig = {
       cdnCaching: false,
       typography: {
         header: "Iosevka",
-        body: "Iosevka",
+        body: "Newsreader",
         code: "Iosevka",
       },
       colors: {
