@@ -25,23 +25,6 @@ export const sharedPageComponents: SharedLayout = {
   ],
   afterBody: [
     Component.ConditionalRender({
-      component: Component.ShuffleNote({
-        label: "⤨ Shuffle: play a random note",
-        // skip stubs, so shuffle always lands on something worth reading
-        filter: (file) => file.slug!.startsWith("Notes/") && (file.text?.length ?? 0) > 2000,
-      }),
-      condition: isHome,
-    }),
-    // every note is listed here, so notes stay reachable without the explorer
-    Component.ConditionalRender({
-      component: Component.RecentNotes({
-        title: "All notes",
-        limit: Number.MAX_SAFE_INTEGER,
-        filter: (file) => file.slug!.startsWith("Notes/") && file.slug !== NOTES_PAGE,
-      }),
-      condition: (page) => page.fileData.slug === NOTES_PAGE,
-    }),
-    Component.ConditionalRender({
       component: Component.Backlinks(),
       condition: isNote,
     }),
